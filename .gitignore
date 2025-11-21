@@ -1,0 +1,49 @@
+# Ambiente virtual
+venv/
+.env
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Arquivos de logs
+*.log
+
+# Configurações locais e temporários
+*.sqlite3
+*.db
+*.DS_Store
+
+# Pastas temporárias
+tmp/
+temp/
+
+# Arquivos gerados pelo editor (VSCode)
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.seed
+docker-compose.override.yml
+
+# Build
+dist/
+build/
+
+# PyInstaller
+*.spec
+
+# Testes
+.coverage
+htmlcov/
+.tox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Redis/Mongo volumes locais
+data/
+dump.rdb
